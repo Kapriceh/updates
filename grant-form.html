@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grant Application-Brewers Community Foundation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Grant Application Form</h1>
+            <p id="description">Fueling community progress through strategic partnerships.</p>
+        </header>
+        <form id="grant-form" action="#" method="POST" enctype="multipart/form-data"></form>
+        <fieldset>
+            <legend>Organization Information</legend>
+            <label for="org-name">Name of Organization *</label>
+            <input type="text" id="org-name" name="org-name" required>
+
+            <label for="org-name">Name of Contact *</label>
+            <input type="text" id="org-name" name="org-name" required>
+
+            <label for="ein">Federal Tax ID (EIN) *</label>
+            <input type="text" id="ein" name="ein" placeholder="XX-XXXXXXX" required>
+
+            </fieldset>
+            <fieldset>
+                <legend>Project Description</legend>
+                <label for = "project-name">Program/Project Name *</label>
+                <input type="text" id="project-name" name="project-name" required>
+                <label for="amount">Requested Amount ($) *</label>
+                <input type="number" id="amount" name="amount" min="1" required>
+                <label for="summary">Executive Summary (Max 500 words)*</label>
+                <textarea id="summary" name="summary" rows="5" required></textarea>
+                   
+                    <fieldset>
+                        <legend>Community Impact Media</legend>
+                        <label  for="impact-media">Upload Photos or Video of your Project *</label>
+                        <input type="file"
+                        id="impact-media"
+                        name="impact-media"
+                        accept="image/*video/*"
+                        multiple
+                        required>
+                        <p class="hint">Accepted formats: JPG, PNG, MP4, MOV. Max size: 25MB per file.</p>
+
+                    </fieldset>
+                    <fieldset>
+                        <legend>Required Documentation</legend>
+                        <label for="tax-letter">IRS Determination Letter (PDF only) *</label>
+                        <input type="file" id="tax-letter" name="tax-letter" accept=".pdf" required>
+                        <p class="file-hint">Max file size: 5MB</p>
+                    </fieldset>
+        <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+    </div>
+
+    </body
+
+    </div>
+    
+</body>
+</html>
